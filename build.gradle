@@ -1,0 +1,25 @@
+plugins {
+    id 'java'
+}
+
+group = 'ru.netology'
+version = '1.0-SNAPSHOT'
+
+java {
+    sourceCompatibility = 11 // работаем с Java 11
+}
+
+compileJava.options.encoding = "UTF-8" // кодировка компилятора для задачи compileJava
+compileTestJava.options.encoding = "UTF-8" // кодировка компилятора для задачи compileTestJava
+
+repositories {
+    mavenCentral()
+}
+
+dependencies { //зависимости проекта
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+}
+
+test {
+    useJUnitPlatform()
+}
